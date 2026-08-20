@@ -1,0 +1,22 @@
+{
+  "name": "Bình An Cookie Manager",
+  "description": "Công cụ cục bộ của Bình An để quản lý cookie Facebook thủ công.",
+  "version": "4.0.0",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon_48.png",
+    "128": "icon_128.png"
+  },
+  "permissions": ["cookies", "activeTab", "storage"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "Bình An Cookie Manager",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon_48.png",
+      "128": "icon_128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "manifest_version": 3
+}

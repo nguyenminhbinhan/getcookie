@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Bình An Cookie Manager</title>
+  <style>
+    body { width: 320px; margin: 0; padding: 16px; color: #202124; font: 14px sans-serif; }
+    h1 { margin: 0 0 12px; font-size: 17px; }
+    .notice { padding: 8px; margin-bottom: 12px; background: #fff4ce; border: 1px solid #e6c84f; font-size: 12px; }
+    label { display: block; margin: 10px 0 4px; font-weight: 600; }
+    textarea { box-sizing: border-box; width: 100%; min-height: 110px; resize: vertical; font: 12px monospace; }
+    button { margin: 8px 4px 0 0; padding: 6px 9px; border: 1px solid #aaa; border-radius: 3px; background: #f5f5f5; cursor: pointer; }
+    button:hover { background: #e8eaed; }
+    .danger { color: #a50e0e; }
+    #status { min-height: 18px; margin-top: 10px; font-size: 12px; }
+    .success { color: #137333; }
+    .error { color: #b3261e; }
+    .account { display: flex; justify-content: space-between; margin-top: 5px; }
+    .account button:first-child { flex: 1; text-align: left; }
+    .account button:last-child { color: #a50e0e; }
+  </style>
+</head>
+<body>
+  <h1><span aria-hidden="true">AN</span> Bình An Cookie Manager</h1>
+  <div class="notice">Tự nhận diện website hiện tại. Chỉ xử lý cục bộ, không gửi cookie ra ngoài.</div>
+  <div>Trang hiện tại: <strong id="currentSite">chưa xác định</strong><br><small id="currentUrl"></small></div>
+  <label for="cookieText">Cookie của website hiện tại</label>
+  <textarea id="cookieText" spellcheck="false" autocomplete="off"></textarea>
+  <div>
+    <button id="reloadButton">Đọc lại</button>
+    <button id="importButton">Nhập cookie</button>
+    <button id="saveButton">Lưu cục bộ</button>
+    <button id="clearButton" class="danger">Xóa cookie trang này</button>
+  </div>
+  <div id="status" role="status"></div>
+  <h2 style="font-size:14px">Tài khoản đã lưu</h2>
+  <div id="accountList"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
